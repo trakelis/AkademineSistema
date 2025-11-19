@@ -1,0 +1,838 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\studentmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\studentmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\adminmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\adminmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\teachermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\teachermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\teachermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\teachermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\teachergrademanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\teachergrademanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\subjectmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\subjectmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\subjectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\subjectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\studentmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\studentmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\groupmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\groupmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\groupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\groupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\domain\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\domain\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\domain\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\domain\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\domain\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\domain\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\domain\\models\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\domain\\models\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\domain\\models\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\domain\\models\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\dataaccess\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\dataaccess\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\dataaccess\\teacherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\dataaccess\\teacherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\dataaccess\\subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\dataaccess\\subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\dataaccess\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\dataaccess\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\dataaccess\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\dataaccess\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\dataaccess\\graderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\dataaccess\\graderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\dataaccess\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\dataaccess\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\studentmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\studentmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\subjectmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\subjectmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\studentmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\studentmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\studentmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\studentmainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\teachermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\teachermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\teachermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\teachermanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\groupmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\groupmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\teachergrademanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\teachergrademanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\teachermainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\teachermainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\subjectform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\subjectform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\subjectmanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\subjectmanagementform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\groupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\groupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\subjectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\subjectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\adminmainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\adminmainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|c:\\users\\laptop\\documents\\project\\akademinesistema\\akademinesistema\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{900B8E38-BDDE-4225-87B1-BFF812C981FE}|AkademineSistema\\AkademineSistema.csproj|solutionrelative:akademinesistema\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\Services\\AuthenticationService.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Services\\AuthenticationService.cs",
+              "RelativeToolTip": "AkademineSistema\\Services\\AuthenticationService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wBUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:48:13.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminMainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\AdminMainForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\AdminMainForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\AdminMainForm.cs",
+              "RelativeToolTip": "AkademineSistema\\AdminMainForm.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:24:48.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminMainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\AdminMainForm.Designer.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\AdminMainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\AdminMainForm.Designer.cs",
+              "RelativeToolTip": "AkademineSistema\\AdminMainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:25:24.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentMainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentMainForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\StudentMainForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentMainForm.cs",
+              "RelativeToolTip": "AkademineSistema\\StudentMainForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:28:44.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeacherForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\TeacherForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherForm.cs",
+              "RelativeToolTip": "AkademineSistema\\TeacherForm.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwI4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:27:53.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Program.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\Program.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Program.cs",
+              "RelativeToolTip": "AkademineSistema\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:29:26.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TeacherManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\TeacherManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherManagementForm.cs",
+              "RelativeToolTip": "AkademineSistema\\TeacherManagementForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:28:20.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TeacherMainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherMainForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\TeacherMainForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherMainForm.cs",
+              "RelativeToolTip": "AkademineSistema\\TeacherMainForm.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAmwJMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:25:46.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TeacherGradeManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherGradeManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\TeacherGradeManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherGradeManagementForm.cs",
+              "RelativeToolTip": "AkademineSistema\\TeacherGradeManagementForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwBAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T13:38:27.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SubjectManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\SubjectManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectManagementForm.cs",
+              "RelativeToolTip": "AkademineSistema\\SubjectManagementForm.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAkwLoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:53:45.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SubjectForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\SubjectForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectForm.cs",
+              "RelativeToolTip": "AkademineSistema\\SubjectForm.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAwwOIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:52:40.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\StudentManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentManagementForm.cs",
+              "RelativeToolTip": "AkademineSistema\\StudentManagementForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:26:41.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentForm.cs",
+              "RelativeToolTip": "AkademineSistema\\StudentForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAANUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:25:11.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\LoginForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\LoginForm.cs",
+              "RelativeToolTip": "AkademineSistema\\LoginForm.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwF4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:57:39.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GroupManagementForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\GroupManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\GroupManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\GroupManagementForm.cs",
+              "RelativeToolTip": "AkademineSistema\\GroupManagementForm.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAkwMIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:32:07.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GroupForm.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\GroupForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\GroupForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\GroupForm.cs",
+              "RelativeToolTip": "AkademineSistema\\GroupForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:31:39.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\Domain\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\User.cs",
+              "RelativeToolTip": "AkademineSistema\\Domain\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:07:29.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\Domain\\Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Teacher.cs",
+              "RelativeToolTip": "AkademineSistema\\Domain\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:07:46.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\Domain\\Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Subject.cs",
+              "RelativeToolTip": "AkademineSistema\\Domain\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:07:50.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\Domain\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Student.cs",
+              "RelativeToolTip": "AkademineSistema\\Domain\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T13:30:44.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Administrator.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Administrator.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\Domain\\Models\\Administrator.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Administrator.cs",
+              "RelativeToolTip": "AkademineSistema\\Domain\\Models\\Administrator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:38:38.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Grade.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\Domain\\Models\\Grade.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\Domain\\Models\\Grade.cs",
+              "RelativeToolTip": "AkademineSistema\\Domain\\Models\\Grade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:07:55.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\UserRepository.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\DataAccess\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\UserRepository.cs",
+              "RelativeToolTip": "AkademineSistema\\DataAccess\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:45:18.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TeacherRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\TeacherRepository.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\DataAccess\\TeacherRepository.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\TeacherRepository.cs",
+              "RelativeToolTip": "AkademineSistema\\DataAccess\\TeacherRepository.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAIwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:44:06.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SubjectRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\SubjectRepository.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\DataAccess\\SubjectRepository.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\SubjectRepository.cs",
+              "RelativeToolTip": "AkademineSistema\\DataAccess\\SubjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:31:44.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\DataAccess\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\StudentRepository.cs",
+              "RelativeToolTip": "AkademineSistema\\DataAccess\\StudentRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAADwv6sAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:43:28.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\GroupRepository.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\DataAccess\\GroupRepository.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\GroupRepository.cs",
+              "RelativeToolTip": "AkademineSistema\\DataAccess\\GroupRepository.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAUwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:33:14.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GradeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\GradeRepository.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\DataAccess\\GradeRepository.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\GradeRepository.cs",
+              "RelativeToolTip": "AkademineSistema\\DataAccess\\GradeRepository.cs",
+              "ViewState": "AgIAAC8BAAAAAAAAAAAuwPoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:51:23.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\DataAccess\\DatabaseConnection.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\DataAccess\\DatabaseConnection.cs",
+              "RelativeToolTip": "AkademineSistema\\DataAccess\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:14:01.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StudentMainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentMainForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\StudentMainForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentMainForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\StudentMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:22:52.349Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SubjectManagementForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\SubjectManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectManagementForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\SubjectManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:53:42.82Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "StudentManagementForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\StudentManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentManagementForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\StudentManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:26:38.767Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "StudentMainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentMainForm.Designer.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\StudentMainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentMainForm.Designer.cs",
+              "RelativeToolTip": "AkademineSistema\\StudentMainForm.Designer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADgvysAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:28:56.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TeacherMainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherMainForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\TeacherMainForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherMainForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\TeacherMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:22:35.62Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TeacherManagementForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\TeacherManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherManagementForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\TeacherManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:28:19.283Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GroupManagementForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\GroupManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\GroupManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\GroupManagementForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\GroupManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:32:06.485Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TeacherGradeManagementForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherGradeManagementForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\TeacherGradeManagementForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherGradeManagementForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\TeacherGradeManagementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T13:38:26.506Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TeacherMainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherMainForm.Designer.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\TeacherMainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherMainForm.Designer.cs",
+              "RelativeToolTip": "AkademineSistema\\TeacherMainForm.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAArwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:26:04.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SubjectForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectForm.Designer.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\SubjectForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectForm.Designer.cs",
+              "RelativeToolTip": "AkademineSistema\\SubjectForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:05:24.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AdminMainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\AdminMainForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\AdminMainForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\AdminMainForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\AdminMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:22:15.06Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SubjectManagementForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectManagementForm.Designer.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\SubjectManagementForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectManagementForm.Designer.cs",
+              "RelativeToolTip": "AkademineSistema\\SubjectManagementForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:54:25.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "GroupForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\GroupForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\GroupForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\GroupForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\GroupForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:31:38.425Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TeacherForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\TeacherForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\TeacherForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\TeacherForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:27:51.614Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "StudentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\StudentForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\StudentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:25:09.309Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\LoginForm.Designer.cs",
+              "RelativeToolTip": "AkademineSistema\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAASwGwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:56:08.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SubjectForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\SubjectForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\SubjectForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\SubjectForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:52:38.275Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\LoginForm.cs",
+              "RelativeDocumentMoniker": "AkademineSistema\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\LoginForm.cs [Design]",
+              "RelativeToolTip": "AkademineSistema\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:56:04.34Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AdminMainForm.resx",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\AdminMainForm.resx",
+              "RelativeDocumentMoniker": "AkademineSistema\\AdminMainForm.resx",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\AdminMainForm.resx",
+              "RelativeToolTip": "AkademineSistema\\AdminMainForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-19T09:37:04.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "LoginForm.resx",
+              "DocumentMoniker": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\LoginForm.resx",
+              "RelativeDocumentMoniker": "AkademineSistema\\LoginForm.resx",
+              "ToolTip": "C:\\Users\\Laptop\\Documents\\Project\\AkademineSistema\\AkademineSistema\\LoginForm.resx",
+              "RelativeToolTip": "AkademineSistema\\LoginForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-19T08:19:09.332Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
